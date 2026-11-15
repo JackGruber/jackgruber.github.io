@@ -26,6 +26,7 @@ navbar-links:
     - Battletech: "pages/tabletop/battletech"
     - Warhammer 40.000: "pages/tabletop/40k"
     - Infinity: "pages/tabletop/Infinity"
+    - Necromunda: "pages/tabletop/necromunda"
     - Saga: "pages/tabletop/saga"
     - Summoners: "pages/tabletop/summoners"
     - Trench Crusade: "pages/tabletop/trench-crusade"
